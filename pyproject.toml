@@ -1,0 +1,18 @@
+[project]
+name = "webscrapper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "boto3>=1.43.5",
+    "kafka-python>=2.3.1",
+    "langdetect>=1.0.9",
+    "minio>=7.2.20",
+    "pandas>=3.0.2",
+    "psycopg2>=2.9.12",
+    "psycopg2-binary>=2.9.12",
+    "requests>=2.33.1",
+    "scrapy>=2.15.2",
+]
